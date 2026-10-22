@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<!-- Esto es lo que se le envia a la maquina -->
+		<tittle> La web de Lucas Quiles</tittle>
+		<meta charsel="utf-8">
+		<style>
+			body{
+				background:lightcyan;
+				font-family:Arial;
+			}
+			header,main,footer{
+				background:navy;
+				width:630px;
+				margin:auto;
+				padding:20px;
+				text-decoration:none;
+			}
+		a{
+      	color:whitesmoke;	/* color de la letra */
+        background:indigo; /* color de fondo */
+        padding:10px;
+        text-decoration:none;
+        display:inline-block;
+        width:100px;
+		text-align:center;
+      }
+	  p{
+		text-align:justify;
+		font-size:13px;
+		color:white;
+		}
+		h1{
+			font-size:48px;
+			font-family:serif;
+			color:white;
+			}
+		h2{
+			font-size:20px;
+			font-family:serif;
+			color:white;
+			}
+		h3{
+			color:lightblue;
+			}
+		h4{
+			color:lightblue;
+			}
+		form{
+      	display:flex;
+        flex-direction:column;
+        gap:10px;
+			}
+	
+		</style>
+	</head>
+	<body>
+		<!-- Esto es lo que se muestra al ser humano -->
+		<header>
+			<h1>Lucas Quiles Rubio</h1>
+			<h2>Alumno, estudiante en CEAC</h2>
+			<nav>
+				<a href="#inicio">Inicio</a>
+				<a href="#destacado">Destacado</a>
+				<a href="#sobremi">Sobre mi</a>
+				<a href="#blog">Blog</a>
+				<a href="#contacto">Contacto</a>
+			</nav>
+		</header>
+		<main>
+			<section id="inicio">
+				<h3>Inicio</h3>
+				<p>Mi nombre es Lucas Quiles Rubio, soy estudiante de ASIR en CEAC actualmente, me considero una persona que no se da por vencido facilmente, una persona que cuando quiere algo va a por ello sin importarle lo que cueste, y alguien a quien le gusta mucho el mundo de la informatica y por ello esta estudiando este ciclo superior, esta es mi primera pagina pagina web con toda mi informacion, trabajando en codigo HTML y CSS.</p>
+				<img src="images.jfif">
+			</section>
+			<section id="destacado">
+				<h3>Destacado</h3>
+				<p>A destacar de mi, de cara a un trabajo o a una empresa, diria que tengo mucho que ofrecer, siempre aporto muchas ganas de mejorar y aprender. Tambien me gustaria destacar mi gran habilidad para hacerlo practicamente todo bien una vez me lo han explicado, con esto quiero decir que aprendo bastante rapido, soy una persona bastante sociable, no tengo problemas en trabajar en equipo, de hecho me gusta mucho trabajar en equipo.</p>
+			</section>
+			<section id="sobremi">
+				<h3>Sobre mi</h3>
+			</section>
+			<section id="blog">
+				<h3>Blog</h3>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+				</article>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+				</article>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Este es el texto del articulo</p>
+				</article>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+				</article>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+				</article>
+				<article>
+					<h4>Titulo del articulo</h4>
+					<time>2026-10-16</time>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+				</article>
+			</section>
+			<section id="contacto">
+				<h3>Contacto</h3>
+				<form>
+					<label for="nombre">Introduce tu nombre</label>
+					<input name="nombre" id="nombre" type="text"> 
+					<label for="correo">Introduce tu correo-e</label>
+					<input name="correo" id="correo" type="email">
+					<label for="texto">Introduce tu mensaje</label>
+					<textarea id="texto" name="texto"></textarea>
+					<input type="submit">
+				</form>
+			</section>
+		</main>
+		<footer>
+			Yo soy el pie de pagina
+		</footer>
+	</body>
+</html>
