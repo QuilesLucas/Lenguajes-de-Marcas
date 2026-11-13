@@ -1,0 +1,43 @@
+{
+	"Datos_personales":{
+		"nombre":"Lucas",
+		"apellidos":"Quiles Rubio",
+		"edad":"20",
+	},
+	"Experiencia_laboral":{
+		"Empresa":"Hospital General de Castellón de la Plana",
+		"Fecha":"03/2024-06/2024",
+		"Descripcion":"Practicas profesionales hechas al finalizar el grado medio de SMR (Sistemas Microinformáticos en Red)",
+	},
+	"Formación":{
+		"Titulo_1":{
+			"Titulo":"Educacion secundaria obligatoria",
+			"Fecha":"09/2018-06/2022",
+		},
+		"Titulo_2":{
+			"Titulo":"Sistemas Microinformáticos en Red",
+			"Fecha":"09/2022-06/2024",
+			"Descripcion":"Grado medio de informatica hecho en Castellón, en el que he aprendido entre muchas otras cosas a saber lo que es trabajar en empresa, trabajar en equipo y saber lo que es el compromiso laboralmente hablando.",
+		},
+		"Idiomas":{
+			"Idioma_1":{
+				"Ingles":"Nivel B2",
+				"Fecha":"2025-2026",
+				"Descripcion":"Llevo estudiando ingles desde pequeño y voy a seguir estudiando ingles porque me encantan los idiomas y seguir mejorando mi nivel continuamente.",
+			},
+			"Idioma_2":{
+				"Valenciano":"Nivel B2",
+				"Fecha":"En proceso",
+			},
+		"Contacto":{
+			"Nº de Telefono":"+34 688 82 73 01",
+			"E-mail":{
+				"Profesional":"lucas.quiles.rubio@alu.ceacfp.es",
+				"Personal":"lucasquilesrubio@gmail.com",
+			},
+			"Github":"https://github.com/QuilesLucas",
+			"Linkedin":"Proximamente...",
+			"X (Twitter)":"https://x.com/home?lang=es",
+		}
+		
+}

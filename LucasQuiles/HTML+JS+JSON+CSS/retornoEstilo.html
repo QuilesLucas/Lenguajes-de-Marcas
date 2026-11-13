@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+	<head>
+		<style>
+			body,html{background:gray;}
+			header,main,footer{padding:40px;width:800px;margin:auto;background:white;}
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1>El blog de Lucas Quiles</h1>
+		</header>
+		<main>
+			<!--Lo que quiero es que los articulos vayan aqui-->
+		</main>
+		<footer>
+			(c) Lucas Quiles Rubio
+		</footer>
+		<script>
+			let principal = document.querySelector("main")
+			fetch("articulos.json")
+			.then(function(retorno){return retorno.json()})
+			.then(function(datos){
+				console.log(datos)
+				datos.forEach(function(articulo){
+					//Escribo el titulo
+					principal.innerHTML += "<h3>"+articulo.titulo+"</h3>"
+					//Escribo la fecha
+					principal.innerHTML += "<time>"+articulo.fecha+"</time>"
+					//Escribo el contenido
+					principal.innerHTML += "<p>"+articulo.contenido+"</p>"
+				})
+			})
+		</script>
+	</body>
+</html>
