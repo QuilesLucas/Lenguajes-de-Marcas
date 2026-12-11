@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calendario anual 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        #calendario {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .mes {
+            background-color: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            text-align: center;
+            color: #3978e8;
+            margin-top: 0;
+        }
+
+        .dias {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 4px;
+        }
+
+        .semana {
+            text-align: center;
+            font-size: 12px;
+            font-weight: bold;
+            color: #555;
+            padding: 5px 0;
+        }
+
+        .dia {
+            background-color: #f3f5f9;
+            border-radius: 5px;
+            text-align: center;
+            padding: 8px 0;
+            font-size: 13px;
+            transition: 0.2s;
+        }
+
+        .dia:hover {
+            background-color: #3978e8;
+            color: white;
+            cursor: pointer;
+        }
+
+        .vacio {
+            padding: 8px 0;
+        }
+
+        @media (max-width: 800px) {
+            #calendario {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            #calendario {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Calendario anual 2026</h1>
+
+    <div id="calendario"></div>
+
+    <script>
+        let calendario = document.querySelector("#calendario");
+
+        let meses = [
+            "Enero", "Febrero", "Marzo",
+            "Abril", "Mayo", "Junio",
+            "Julio", "Agosto", "Septiembre",
+            "Octubre", "Noviembre", "Diciembre"
+        ];
+
+        let diasSemana = ["L", "M", "X", "J", "V", "S", "D"];
+
+        for (let mes = 0; mes < 12; mes++) {
+
+            let contenido = '<div class="mes">';
+            contenido += '<h2>' + meses[mes] + '</h2>';
+            contenido += '<div class="dias">';
+
+            for (let i = 0; i < 7; i++) {
+                contenido += '<div class="semana">' + diasSemana[i] + '</div>';
+            }
+
+            let primerDia = new Date(2026, mes, 1).getDay();
+            let diasMes = new Date(2026, mes + 1, 0).getDate();
+
+            // Ajustar para que la semana empiece en lunes
+            let espacios = (primerDia + 6) % 7;
+
+            for (let i = 0; i < espacios; i++) {
+                contenido += '<div class="vacio"></div>';
+            }
+
+            for (let dia = 1; dia <= diasMes; dia++) {
+                contenido += '<div class="dia">' + dia + '</div>';
+            }
+
+            contenido += '</div>';
+            contenido += '</div>';
+
+            calendario.innerHTML += contenido;
+        }
+    </script>
+
+</body>
+</html>

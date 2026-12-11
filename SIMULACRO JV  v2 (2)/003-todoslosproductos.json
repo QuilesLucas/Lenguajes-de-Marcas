@@ -1,0 +1,124 @@
+{
+    "ProductosSelfCare": [
+        {
+        "nombre": "Mascarilla Led", 
+        "descripcion": "Mascarilla de leds para eliminar imperfecciones faciales",
+        "precio": "50€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Crema para la cara", 
+        "descripcion": "crema para arrugas",
+        "precio": "10€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Serum de Vitamina C", 
+        "descripcion": "Tratamiento concentrado con alto poder antioxidante que neutraliza los radicales libres, atenúa manchas superficiales, estimula la síntesis de colágeno y devuelve la luminosidad a las pieles apagadas.",
+        "precio": "10€ - 35€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Serum de Acido hialuronico", 
+        "descripcion": "Fórmula ligera capaz de retener hasta mil veces su peso en agua. Hidrata en profundidad las distintas capas de la epidermis, mejora la elasticidad y aporta un efecto rellenador inmediato.",
+        "precio": "10€ - 25€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Protector solar facial SPF 50+", 
+        "descripcion": "Fotoprotector de amplio espectro frente a rayos UVA y UVB con textura fluida de rápida absorción. Previene el fotoenvejecimiento prematuro, las quemaduras solares y la aparición de hiperpigmentación.",
+        "precio": "12 € – 24 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Sérum de niacinamida", 
+        "descripcion": "Activo multifunción (vitamina B3) que regula el exceso de sebo, reduce la apariencia de los poros dilatados, calma rojeces y refuerza la barrera lipídica natural de la piel.",
+        "precio": "8 € – 20 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Limpiador facial con ácido salicílico", 
+        "descripcion": "Gel limpiador purificante formulado con betahidroxiácidos (BHA) que penetran en el interior del poro para disolver el sebo acumulado, prevenir puntos negros y mantener la piel libre de brillos sin resecar.",
+        "precio": "10 € – 18 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Agua micelar desmaquillante", 
+        "descripcion": "Solución acuosa con micelas que atrapan como un imán restos de maquillaje, protector solar y partículas de polución. Limpia y tonifica en un solo paso sin necesidad de frotar ni irritar pieles sensibles.",
+        "precio": "5 € – 14 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Contorno de ojos hidratante y descongestionante", 
+        "descripcion": "Emulsión específica para la zona periocular, hasta cinco veces más fina que el resto del rostro. Combate la retención de líquidos en bolsas, atenúa ojeras vasculares o pigmentadas e hidrata líneas de expresión.",
+        "precio": "12 € – 28 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Tónico exfoliante con ácido glicólico", 
+        "descripcion": "Exfoliante químico líquido formulado con alfahidroxiácidos (AHA) que acelera la renovación celular, elimina células muertas acumuladas, suaviza la textura irregular y aporta uniformidad al rostro.",
+        "precio": "10 € – 18 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Mascarilla facial de arcilla purificante", 
+        "descripcion": "Tratamiento semanal rico en minerales absorbentes que desintoxica la piel, elimina impurezas profundas y equilibra las zonas grasas del rostro dejando un acabado limpio y matificado.",
+        "precio": "10 € – 22 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Agua termal en bruma", 
+        "descripcion": "Agua mineralizada en formato vaporizador con propiedades calmantes, antiirritantes y suavizantes. Ideal para aliviar rojeces tras la exposición solar, fijar el maquillaje o refrescar la piel durante el día.",
+        "precio": "8 € – 15 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Bálsamo labial reparador", 
+        "descripcion": "Tratamiento intensivo en stick enriquecido con ceras y aceites nutritivos que repara grietas, alivia la tirantez y crea una película protectora frente al viento, el frío y la sequedad ambiental.",
+        "precio": "4 € – 10 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Exfoliante facial suave", 
+        "descripcion": "Limpiador exfoliante de acción suave con extractos calmantes como la avena. Retira impurezas superficiales y descamaciones sin dañar la barrera cutánea ni provocar microlesiones.",
+        "precio": "9 € – 18 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Loción corporal hidratante con ceramidas", 
+        "descripcion": "Leche corporal de absorción rápida formulada con ceramidas esenciales que restauran la función barrera de la piel seca o sensible, manteniendo una hidratación prolongada durante 24 horas.",
+        "precio": "10 € – 18 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Sérum capilar fortificante para cuero cabelludo", 
+        "descripcion": "Loción concentrada de aplicación directa en la raíz con péptidos y extractos revitalizantes que estimulan la microcirculación del folículo piloso, fortalecen la fibra capilar y mejoran la densidad.",
+        "precio": "18 € – 38 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Gel calmante de aloe vera puro", 
+        "descripcion": "Gel refrescante de textura no grasa con alta concentración de aloe vera. Hidrata, regenera y calma de inmediato la piel tras el afeitado, la depilación o la exposición solar.",
+        "precio": "6 € – 14 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Cepillo limpiador facial eléctrico", 
+        "descripcion": "Dispositivo resistente al agua con tecnología de vibración y cabezales intercambiables que optimiza la limpieza diaria, eliminando restos de suciedad y grasa de manera más eficaz que el lavado manual.",
+        "precio": "20 € – 45 €",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Rodillo de jade y piedra Gua Sha", 
+        "descripcion": "Set de herramientas de masaje facial en piedra natural diseñadas para estimular el drenaje linfático, aliviar la tensión mandibular, desinflamar el rostro por las mañanas y mejorar la absorción de los sérums.",
+        "precio": "50€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Crema hidratante reparadora de noche", 
+        "descripcion": "Crema nutritiva de textura envolvente formulada para actuar durante el ciclo nocturno de regeneración celular, devolviendo confort, suavidad y firmeza a la piel al despertar.",
+        "precio": "14 € – 30 €",
+        "categoria": "Cuidados personales"
+    }
+]
+}

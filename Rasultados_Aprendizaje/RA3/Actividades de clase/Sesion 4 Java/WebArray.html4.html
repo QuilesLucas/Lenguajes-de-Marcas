@@ -1,0 +1,107 @@
+
+<!doctype html>
+<html>
+	<head>
+	</head>
+	<body>
+		<style>	
+			 body{background:gray;font-family:sans-serif;}
+      header,main,footer{background:lightgray;padding:40px;width:400px;margin:auto;}
+      main{box-shadow:0px 0px 30px black;font-size:12px}
+      button{background:lightblue;color:white;border:none;padding:5px;width:70px;}
+      button:first-child{border-radius:30px 0px 0px 30px;}
+      button:last-child{border-radius:0px 30px 30px 0px;}
+      header{text-align:center;}
+      p{text-align: justify;}
+      section{border-boton:1px solid gray}
+      footer{border-top: 1px solid skyblue;text-align: center;color: gray;font-size: 13px;padding-top: 20px;}
+		</style>
+		<header>
+			<h1>La web de Lucas Quiles</h1>
+			<nav>
+				<button id="inicio">Inicio</button>
+				<button id="sobremi">Sobre mi</button>
+				<button id="blog">Blog</button>
+				<button id="contacto">Contacto</button>
+			</nav>
+		</header>
+		<main>
+			<section miseccion="inicio">
+				<h3>Bienvenido a mi web</h3>
+				<p>¡Hola! Soy Lucas Quiles y esta es mi página personal. Aquí podrás conocer un poco más sobre mí, mis estudios, mis aficiones y las cosas que me interesan.</p>
+				<p>Actualmente estoy estudiando ASIR (Administración de Sistemas Informáticos en Red), aprendiendo sobre programación, bases de datos, redes y sistemas operativos.</p>
+				<p>Mi objetivo es seguir aprendiendo, mejorar mis conocimientos informáticos y conseguir grandes cosas en el futuro.</p>
+			</section>
+
+			<section miseccion="sobremi">
+				<h3>Sobre mí</h3>
+				<p>Me llamo Lucas Quiles Rubio, tengo 19 años y soy estudiante de informática.</p>
+				<p>Me considero una persona curiosa, a la que le gusta aprender cosas nuevas, especialmente todo lo relacionado con la tecnología y los ordenadores.</p>
+				<p>Entre mis principales aficiones destacan:</p>
+				<ul>
+					<li>La informática y la tecnología.</li>
+					<li>El gimnasio y el deporte.</li>
+					<li>Los videojuegos, especialmente Clash Royale y CS2.</li>
+					<li>La música urbana y el rap.</li>
+					<li>Viajar y pasar tiempo con mis amigos.</li>
+				</ul>
+				<p>A largo plazo también me gustaría conseguir mis objetivos profesionales y personales, sin dejar de mejorar día a día.</p>
+			</section>
+
+			<section miseccion="blog">
+				<h3>Mi blog</h3>
+				<p>En este apartado compartiré algunas de las cosas que voy aprendiendo, mis intereses y temas que me parecen interesantes.</p>
+
+				<h4>1. Mi experiencia estudiando informática</h4>
+				<p>Estudiar informática me está permitiendo descubrir cómo funcionan los ordenadores, las redes y los sistemas operativos. También estoy aprendiendo lenguajes de programación como Java, JavaScript y HTML.</p>
+
+				<h4>2. El mundo de la tecnología</h4>
+				<p>La tecnología avanza constantemente y cada vez aparecen nuevas herramientas que cambian nuestra forma de trabajar y comunicarnos. Uno de los temas que más me llama la atención actualmente es la inteligencia artificial.</p>
+
+				<h4>3. El gimnasio y la disciplina</h4>
+				<p>El gimnasio es una de mis aficiones principales. Me gusta entrenar, mejorar físicamente y comprobar cómo la constancia y la disciplina pueden ayudar a conseguir resultados.</p>
+
+				<h4>4. Los videojuegos</h4>
+				<p>También me gustan los videojuegos, especialmente Counter-Strike 2 y Clash Royale. Me interesa tanto jugar como conocer las novedades y estrategias de cada juego.</p>
+
+				<p>¡Iré añadiendo nuevas publicaciones próximamente!</p>
+			</section>
+
+			<section miseccion="contacto">
+				<h3>Contacto</h3>
+				<p>¿Quieres ponerte en contacto conmigo? Abajo te dejo mi numero de telefono y mi Email</p>
+				<p>Estoy abierto a conocer gente, compartir conocimientos y hablar sobre tecnología, informática y videojuegos.</p>
+				<p><strong>Nombre:</strong> Lucas Quiles Rubio</p>
+				<p><strong>Nº Telefono:</strong> +34 688 82 73 01</p>
+				<p><strong>E-mail:</strong>lucasquilesrubio@gmail.com</p>
+				<p><strong>Ubicación:</strong> Castellón, España</p>
+				<p>¡Gracias por visitar mi página web!</p>
+			</section>
+		</main>
+		<footer>
+			(c) 2026 Lucas Quiles Rubio
+		</footer>
+		<script>
+			let botones = document.querySelectorAll("Button")
+
+			console.log(botones)
+
+			botones.forEach(function(boton){
+				boton.onclick = function(){
+					console.log("Me has hecho click")
+
+					let secciones = document.querySelectorAll("section")
+
+					secciones.forEach(function(seccion){
+						seccion.style.display = "none"
+						})
+
+
+						let identifiactor = boton.getAttribute("id")
+						document.querySelector("section[miseccion='"+identifiactor+"']").style.display = "block"
+				}
+			})
+		</script>
+	</script>
+	</body>
+</html>

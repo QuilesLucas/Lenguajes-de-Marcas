@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+	<head>
+    <meta charset="utf-8">
+    <style>
+    </style>
+  </head>
+  <body>
+    <p>Ahora introduce tu altura</p>
+    <input type="text" id="altura">
+    <p>Ahora introduce tu peso</p>
+    <input type="text" id="peso">
+    <button>Calcula mi IMC</button>
+    <output></output>
+    <script>
+      let altura = document.querySelector("#altura")
+      let peso = document.querySelector("#peso")
+      let boton = document.querySelector("button")
+      let salida = document.querySelector("output")
+
+      boton.onclick = function(){
+        console.log("hola")
+        let indice = peso.value*1 / (altura.value*1 * altura.value*1)
+        if (indice >= 16 && indice < 16.9){
+          salida.textContent = "Delgadez severa"
+        }else if (indice >= 16 && indice < 16.9){
+          salida.textContent = "Delgadez moderada"
+        }else if (indice >= 16.9 && indice < 18.4){
+          salida.textContent = "Delgadez leve"
+        }else if (indice >= 18.4 && indice < 24.9){
+          salida.textContent = "normopeso"
+        }else if (indice >= 24.9 && indice < 29.9){
+          salida.textContent = "Sobrepeso"
+        }else if (indice >= 29.9 && indice < 34.9){
+          salida.textContent = "Obesidad tipo I"
+        }else if (indice >= 34.9 && indice < 39.9){
+          salida.textContent = "Obesidad tipo II"
+        }else if (indice >= 39.9 && indice < 49.9){
+          salida.textContent = "Obesidad tipo III"
+        }else if (indice >50){
+          salida.textContent = "Obesidad morbida"
+        }
+      }
+    </script>
+</body>
+</html>

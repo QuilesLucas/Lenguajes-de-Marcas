@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+	<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calendario histórico 1978 - Actualidad</title>
+    <style>
+    </style>
+  </head>
+  <body>
+    <input type="number">
+    <button>Calcula</button>
+    <script>
+      let entrada = document.querySelector("input")
+      let button = document.querySelector("button")
+
+      button.onclick = function(){
+        let edad = entrada.value
+        if (edad < 10){
+          document.write ("Eres un niño")
+        }else if(edad >= 10 && edad < 20){
+          document.write ("Ya no eres un niño")
+        }else if(edad >=20 && edad < 40){
+          document.write ("Eres un joven")
+        }else if (edad >=40 && edad < 60){
+          document.write("Yo no eres un joven")
+        }
+      }
+    </script>
+</body>
+</html>

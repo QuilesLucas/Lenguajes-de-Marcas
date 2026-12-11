@@ -1,0 +1,16 @@
+{
+    "ProductosSelfCare": [
+        {
+        "nombre": "Mascarilla Led", 
+        "descripcion": "Mascarilla de leds para eliminar imperfecciones faciales",
+        "precio": "50€",
+        "categoria": "Cuidados personales"
+    },
+    {
+        "nombre": "Crema para la cara", 
+        "descripcion": "crema para arrugas",
+        "precio": "10€",
+        "categoria": "Cuidados personales"
+    }
+]
+}

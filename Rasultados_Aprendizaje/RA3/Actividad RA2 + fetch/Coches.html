@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Sintesis</title>
+</head>
+
+<body>
+    <style>
+    body{background:#e5e5e5;font-family:sans-serif;margin:0;}
+    header,main,footer{width:800px;margin:auto;padding:30px;}
+    header{background:#181818;color:white;text-align:center;}
+    header h1{font-size:35px;text-transform:uppercase;}
+    header p{text-align:center;color:lightgray;}
+    nav{background:#c62828;padding:15px;border-radius:5px;}
+    nav a{color:white;text-decoration:none;margin:15px;}
+    nav a:hover{color:black;}
+    main{background:white;box-shadow:0px 0px 15px gray;}
+    h3{color:#c62828;}
+    p{color:#555;text-align:justify;}
+    article,section{border-bottom:1px solid lightgray;padding:20px;}
+    button{background:#c62828;color:white;border:none;padding:10px;border-radius:5px;cursor:pointer;}
+    button:hover{background:#181818;}
+    footer{background:#181818;color:white;text-align:center;}
+    footer h3{color:white;}
+    footer a{color:lightgray;text-decoration:none;margin:10px;}
+    footer a:hover{color:red;}
+    hr{border:0;}
+    </style>
+    <header>
+        <h1>Recambios de coche</h1>
+        <p><em>tu acompañamiento favorito</em></p>
+        <nav>
+            <a href="#Inicio">Inicio</a>
+            <a href="#Productos">Productos</a>
+            <a href="#Contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+       
+    </main>
+
+    <hr>
+
+    <footer>
+        <h3>Lucas Quiles Rubio</h3>
+        <h4>Redes sociales</h4>
+        <a href="">Instagram</a>
+        <a href="">TikTok</a>
+        <a href="">Whatsapp</a>
+    </footer>
+
+    <script>
+        let principal = document.querySelector("main"); // Selecciono la etiqueta main
+
+        fetch("Recambios.json") // Traeme el archivo Recambios.json
+            .then(function(retorno) {
+                return retorno.json();
+            })
+            .then(function(datos) { // Cuando lleguen los datos
+                console.log(datos); // Pintamelos en la consola
+
+                datos.Recambios.forEach(function(articulo) { // Para cada articulo en los datos
+
+                    // Escribo el título
+                    principal.innerHTML += "<h3>" + articulo.nombre + "</h3>";
+
+                    // Escribo la descripción
+                    principal.innerHTML += "<p>" + articulo.descripcion + "</p>";
+
+                    // Escribo el precio
+                    principal.innerHTML += "<p>" + articulo.precio + " €</p>";
+
+                    // Escribo el peso
+                    principal.innerHTML += "<p>" + articulo.peso + " kg</p>";
+
+                    // Escribo la categoría
+                    principal.innerHTML += "<p>" + articulo.categoria + "</p>";
+
+                });
+            })
+            .catch(function(error) {
+                console.log("Error al cargar el archivo JSON:", error);
+            });
+    </script>
+
+</body>
+</html>
