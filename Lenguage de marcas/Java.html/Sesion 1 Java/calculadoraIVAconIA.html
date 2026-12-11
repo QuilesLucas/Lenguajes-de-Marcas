@@ -1,0 +1,112 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Calculadora de IVA</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf0f8;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .contenedor {
+            background-color: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #b8c5d6;
+        }
+
+        h1 {
+            color: #23395d;
+        }
+
+        .resultado {
+            background-color: #f3f6fb;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333333;
+        }
+
+        .total {
+            color: #237a45;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #3973ac;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #23395d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>Calculadora de IVA</h1>
+        <p>Calcula el IVA del 21 % de una cantidad.</p>
+
+        <button onclick="calcularIVA()">Introducir base</button>
+
+        <div class="resultado">
+            <p id="base">Base imponible: --</p>
+            <p id="iva">IVA (21 %): --</p>
+            <p class="total" id="total">Total: --</p>
+        </div>
+    </div>
+
+    <script>
+        // Primero pregunto al usuario cual es la base
+        function calcularIVA() {
+            let base_imponible = prompt("Indica la base");
+
+            // Compruebo que se haya introducido una cantidad
+            if (base_imponible !== null && base_imponible.trim() !== ""
+                && !isNaN(base_imponible) && Number(base_imponible) >= 0) {
+
+                // Convierto la base en numero
+                base_imponible = Number(base_imponible);
+
+                // Calculamos el IVA
+                let iva = base_imponible * 0.21;
+
+                // Calculamos el total
+                let total = base_imponible + iva;
+
+                // Sacamos los resultados por pantalla
+                document.getElementById("base").textContent =
+                    "Base imponible: " + base_imponible.toFixed(2) + " €";
+
+                document.getElementById("iva").textContent =
+                    "IVA (21 %): " + iva.toFixed(2) + " €";
+
+                document.getElementById("total").textContent =
+                    "Total: " + total.toFixed(2) + " €";
+            } else {
+                alert("Introduce una cantidad valida.");
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Agenda</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #101827, #202c45);
+      color: white;
+      padding: 40px 20px;
+    }
+
+    .contenedor {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    header {
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 35px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #aab6cc;
+    }
+
+    .panel {
+      background: #1c2940;
+      padding: 25px;
+      border-radius: 18px;
+      border: 1px solid #34435e;
+      margin-bottom: 25px;
+    }
+
+    .panel h2 {
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .formulario {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #40516e;
+      border-radius: 9px;
+      background: #111c30;
+      color: white;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #818cf8;
+    }
+
+    input::placeholder {
+      color: #8794aa;
+    }
+
+    .email {
+      grid-column: span 2;
+    }
+
+    button {
+      border: none;
+      padding: 13px;
+      border-radius: 9px;
+      background: #6366f1;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #818cf8;
+      transform: translateY(-2px);
+    }
+
+    .formulario button {
+      grid-column: span 2;
+    }
+
+    .buscador {
+      margin-bottom: 18px;
+    }
+
+    .contactos {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contacto {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #1c2940;
+      border: 1px solid #34435e;
+      border-radius: 14px;
+      padding: 18px;
+      gap: 15px;
+      transition: 0.2s;
+    }
+
+    .contacto:hover {
+      border-color: #818cf8;
+      transform: translateY(-2px);
+    }
+
+    .informacion {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 0;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .datos h3 {
+      margin-bottom: 5px;
+    }
+
+    .datos p {
+      color: #aab6cc;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .eliminar {
+      background: #dc3545;
+      padding: 9px 13px;
+      flex-shrink: 0;
+    }
+
+    .eliminar:hover {
+      background: #ef4444;
+    }
+
+    .contador {
+      color: #aab6cc;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .vacio {
+      color: #aab6cc;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media (max-width: 550px) {
+      .formulario {
+        grid-template-columns: 1fr;
+      }
+
+      .email,
+      .formulario button {
+        grid-column: span 1;
+      }
+
+      .contacto {
+        padding: 13px;
+      }
+
+      .eliminar {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <header>
+      <h1>📇 Mi Agenda</h1>
+      <p>Todos tus contactos organizados en un solo lugar.</p>
+    </header>
+
+    <section class="panel">
+      <h2>+ Añadir contacto</h2>
+
+      <div class="formulario">
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="text" id="apellidos" placeholder="Apellidos">
+        <input type="email" id="email" class="email" placeholder="Correo electrónico">
+        <button onclick="agregarContacto()">Guardar contacto</button>
+      </div>
+    </section>
+
+    <section>
+      <input
+        type="text"
+        id="buscar"
+        class="buscador"
+        placeholder="🔍 Buscar contacto..."
+        oninput="mostrarAgenda()"
+      >
+
+      <p class="contador" id="contador"></p>
+
+      <div class="contactos" id="listaContactos"></div>
+    </section>
+
+  </div>
+
+  <script>
+
+    let agenda = []
+
+    agenda.push({
+      "nombre": "Lucas",
+      "apellidos": "Quiles Rubio",
+      "email": "lucasquilesrubio@gmail.com"
+    })
+
+    agenda.push({
+      "nombre": "Paula",
+      "apellidos": "Julia Zamant",
+      "email": "paulajulia@gmail.com"
+    })
+
+    function mostrarAgenda() {
+
+      let lista = document.getElementById("listaContactos")
+      let busqueda = document.getElementById("buscar").value.toLowerCase()
+
+      lista.innerHTML = ""
+
+      let filtrados = agenda.filter(contacto =>
+        (contacto.nombre + " " + contacto.apellidos + " " + contacto.email)
+        .toLowerCase().includes(busqueda)
+      )
+
+      document.getElementById("contador").textContent =
+        filtrados.length + " contactos encontrados"
+
+      if (filtrados.length === 0) {
+        lista.innerHTML = '<p class="vacio">No se han encontrado contactos.</p>'
+      }
+
+      filtrados.forEach(contacto => {
+
+        let posicion = agenda.indexOf(contacto)
+
+        let tarjeta = document.createElement("div")
+        tarjeta.className = "contacto"
+
+        tarjeta.innerHTML = `
+          <div class="informacion">
+            <div class="avatar">
+              ${contacto.nombre.charAt(0).toUpperCase()}
+            </div>
+
+            <div class="datos">
+              <h3>${contacto.nombre} ${contacto.apellidos}</h3>
+              <p>${contacto.email}</p>
+            </div>
+          </div>
+
+          <button class="eliminar" onclick="eliminarContacto(${posicion})">
+            Eliminar
+          </button>
+        `
+
+        lista.appendChild(tarjeta)
+
+      })
+    }
+
+    function agregarContacto() {
+
+      let nombre = document.getElementById("nombre").value.trim()
+      let apellidos = document.getElementById("apellidos").value.trim()
+      let email = document.getElementById("email").value.trim()
+
+      if (nombre === "" || apellidos === "" || email === "") {
+        alert("Rellena todos los campos.")
+        return
+      }
+
+      agenda.push({
+        "nombre": nombre,
+        "apellidos": apellidos,
+        "email": email
+      })
+
+      document.getElementById("nombre").value = ""
+      document.getElementById("apellidos").value = ""
+      document.getElementById("email").value = ""
+
+      mostrarAgenda()
+    }
+
+    function eliminarContacto(posicion) {
+
+      if (confirm("¿Quieres eliminar este contacto?")) {
+        agenda.splice(posicion, 1)
+        mostrarAgenda()
+      }
+
+    }
+
+    mostrarAgenda()
+
+  </script>
+
+</body>
+</html>

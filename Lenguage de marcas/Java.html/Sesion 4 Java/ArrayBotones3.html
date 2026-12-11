@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+	<head>
+	</head>
+	<body>
+		<style>
+			 body{background:lightgray;font-family:sans-serif;}
+      header,main,footer{background:white;padding:40px;width:400px;margin:auto;}
+      button{background:black;color:white;border:none;padding:5px;width:70px;}
+      button:first-child{border-radius:30px 0px 0px 30px;}
+      button:last-child{border-radius:0px 30px 30px 0px;}
+      header{text-align:center;}
+		</style>
+		<header>
+			<h1>La web de Lucas Quiles</h1>
+			<nav>
+				<button id="inicio">Inicio</button>
+				<button id="sobremi">Sobre mi</button>
+				<button id="blog">Blog</button>
+				<button id="contacto">Contacto</button>
+			</nav>
+		</header>
+		<main>
+			<section miseccion="inicio">
+				<h3>Inicio</h3>
+				<p>Esra es la seccion de inicio</p>
+			</section>
+			<section miseccion="sobremi">
+				<h3>Sobre mi</h3>
+				<p>Esta es la seccion sobre mi</p>
+			</section>
+			<section miseccion="blog">
+				<h3>Blog</h3>
+				<p>Esta es la secion del blog</p>
+			</section>
+			<section miseccion ="contacto">
+				<h3>Contacto</h3>
+				<p>Esta es la seccion del contacto</p>
+			</section>
+		</main>
+		<footer>
+			(c) 2026 Lucas Quiles Rubio
+		</footer>
+		<script>
+			let botones = document.querySelectorAll("Button")
+
+			console.log(botones)
+
+			botones.forEach(function(boton){
+				boton.onclick = function(){
+					console.log("Me has hecho click")
+
+					let secciones = document.querySelectorAll("section")
+
+					secciones.forEach(function(seccion){
+						seccion.style.display = "none"
+						let identifiactor = yhis.getAttribute("identifiactor")
+						document.querySelector("section[miseccion='"+identifiactor+"']").style.display = "block"
+					})
+				}
+			})
+		</script>
+	</script>
+	</body>
+</html>

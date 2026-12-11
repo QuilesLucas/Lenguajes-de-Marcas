@@ -1,0 +1,217 @@
+
+{
+  "Recambios": [
+    {
+      "nombre": "Motor 2.0 TDI",
+      "descripcion": "Motor diesel 2.0 TDI usado, revisado y en buen estado.",
+      "precio": 2450.00,
+      "peso": 180,
+      "categoria": "Motor"
+    },
+    {
+      "nombre": "Turbo 1.9 TDI",
+      "descripcion": "Turbocompresor revisado para motores diesel 1.9 TDI.",
+      "precio": 380.00,
+      "peso": 8.5,
+      "categoria": "Motor"
+    },
+    {
+      "nombre": "Alternador 120A",
+      "descripcion": "Alternador de 120 amperios para generar electricidad.",
+      "precio": 145.00,
+      "peso": 6,
+      "categoria": "Electricidad"
+    },
+    {
+      "nombre": "Motor de arranque",
+      "descripcion": "Motor electrico encargado de arrancar el vehiculo.",
+      "precio": 110.00,
+      "peso": 4.5,
+      "categoria": "Electricidad"
+    },
+    {
+      "nombre": "Radiador de agua",
+      "descripcion": "Radiador para refrigerar el motor y evitar sobrecalentamientos.",
+      "precio": 95.00,
+      "peso": 5,
+      "categoria": "Refrigeracion"
+    },
+    {
+      "nombre": "Filtro de aire",
+      "descripcion": "Filtro que limpia el aire que entra al motor.",
+      "precio": 22.00,
+      "peso": 0.5,
+      "categoria": "Filtros"
+    },
+    {
+      "nombre": "Disco de freno delantero",
+      "descripcion": "Disco metalico para el sistema de frenado delantero.",
+      "precio": 85.00,
+      "peso": 7,
+      "categoria": "Frenos"
+    },
+    {
+      "nombre": "Pastillas de freno",
+      "descripcion": "Juego de pastillas para mejorar la frenada del vehiculo.",
+      "precio": 42.00,
+      "peso": 1.5,
+      "categoria": "Frenos"
+    },
+    {
+      "nombre": "Amortiguador delantero",
+      "descripcion": "Amortiguador para absorber impactos y mejorar la estabilidad.",
+      "precio": 75.00,
+      "peso": 5.5,
+      "categoria": "Suspension"
+    },
+    {
+      "nombre": "Muelle de suspension",
+      "descripcion": "Muelle metalico para el sistema de suspension.",
+      "precio": 55.00,
+      "peso": 3,
+      "categoria": "Suspension"
+    },
+    {
+      "nombre": "Pinza de freno",
+      "descripcion": "Pinza que presiona las pastillas contra el disco de freno.",
+      "precio": 120.00,
+      "peso": 4,
+      "categoria": "Frenos"
+    },
+    {
+      "nombre": "Brazo de suspension",
+      "descripcion": "Pieza que conecta la rueda con el chasis del vehiculo.",
+      "precio": 68.00,
+      "peso": 4.5,
+      "categoria": "Suspension"
+    },
+    {
+      "nombre": "Paragolpes delantero",
+      "descripcion": "Paragolpes delantero usado con pequenos signos de desgaste.",
+      "precio": 190.00,
+      "peso": 12,
+      "categoria": "Carroceria"
+    },
+    {
+      "nombre": "Capo delantero",
+      "descripcion": "Capo delantero de acero para proteger el compartimento del motor.",
+      "precio": 260.00,
+      "peso": 18,
+      "categoria": "Carroceria"
+    },
+    {
+      "nombre": "Retrovisor derecho",
+      "descripcion": "Retrovisor exterior derecho con regulacion electrica.",
+      "precio": 75.00,
+      "peso": 1.8,
+      "categoria": "Carroceria"
+    },
+    {
+      "nombre": "Faro delantero LED",
+      "descripcion": "Faro delantero con tecnologia LED para mejorar la iluminacion.",
+      "precio": 180.00,
+      "peso": 3,
+      "categoria": "Iluminacion"
+    },
+    {
+      "nombre": "Piloto trasero",
+      "descripcion": "Piloto trasero para senalizacion y frenado.",
+      "precio": 65.00,
+      "peso": 1.2,
+      "categoria": "Iluminacion"
+    },
+    {
+      "nombre": "Puerta delantera izquierda",
+      "descripcion": "Puerta delantera izquierda usada en buen estado.",
+      "precio": 320.00,
+      "peso": 25,
+      "categoria": "Carroceria"
+    },
+    {
+      "nombre": "Volante multifuncion",
+      "descripcion": "Volante con botones integrados para controlar diferentes funciones.",
+      "precio": 150.00,
+      "peso": 3.5,
+      "categoria": "Interior"
+    },
+    {
+      "nombre": "Salpicadero completo",
+      "descripcion": "Conjunto del salpicadero para el interior del vehiculo.",
+      "precio": 280.00,
+      "peso": 15,
+      "categoria": "Interior"
+    },
+    {
+      "nombre": "Asiento delantero",
+      "descripcion": "Asiento delantero usado con tapiceria en buen estado.",
+      "precio": 220.00,
+      "peso": 20,
+      "categoria": "Interior"
+    },
+    {
+      "nombre": "Radio multimedia",
+      "descripcion": "Radio multimedia con pantalla y conexion Bluetooth.",
+      "precio": 130.00,
+      "peso": 1.5,
+      "categoria": "Electronica"
+    },
+    {
+      "id": 25,
+      "nombre": "Cuadro de instrumentos",
+      "descripcion": "Panel electronico que muestra velocidad y datos del vehiculo.",
+      "precio": 115.00,
+      "peso": 1.2,
+      "categoria": "Electronica"
+    },
+    {
+      "nombre": "Elevalunas electrico",
+      "descripcion": "Mecanismo electrico para subir y bajar las ventanillas.",
+      "precio": 60.00,
+      "peso": 2.5,
+      "categoria": "Electronica"
+    },
+    {
+      "id": 27,
+      "nombre": "Caja de cambios manual",
+      "descripcion": "Caja de cambios manual usada y revisada.",
+      "precio": 850.00,
+      "peso": 45,
+      "categoria": "Transmision"
+    },
+    {
+      "nombre": "Kit de embrague",
+      "descripcion": "Kit completo de embrague para transmitir la potencia del motor.",
+      "precio": 210.00,
+      "peso": 8,
+      "categoria": "Transmision"
+    },
+    {
+      "nombre": "Llanta de aleacion 17",
+      "descripcion": "Llanta de aleacion de 17 pulgadas usada en buen estado.",
+      "precio": 125.00,
+      "peso": 11,
+      "categoria": "Ruedas"
+    },
+    {
+      "nombre": "Bateria 70Ah",
+      "descripcion": "Bateria de 70 amperios hora para el sistema electrico.",
+      "precio": 105.00,
+      "peso": 16,
+      "categoria": "Electricidad"
+    },
+    {
+      "nombre": "Compresor de aire acondicionado",
+      "descripcion": "Compresor encargado de impulsar el gas refrigerante del aire acondicionado.",
+      "precio": 240.00,
+      "peso": 7,
+      "categoria": "Climatizacion"
+    },
+    {
+      "nombre": "Catalizador",
+      "descripcion": "Componente del escape que reduce las emisiones contaminantes.",
+      "precio": 310.00,
+      "peso": 5,
+      "categoria": "Escape"
+    }
+  ]
+}

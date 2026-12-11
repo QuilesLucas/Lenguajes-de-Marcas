@@ -1,0 +1,245 @@
+
+{
+  "Clientes": [
+    {
+      "nombre": "Carlos",
+      "apellidos": "Sanchez Rubio",
+      "email": "carlosanchezrubio@gmail.com",
+      "direccion": "Carretera de Lliria, 35",
+      "telefono": "+34 699 75 42 68",
+      "poblacion": "Burjassot"
+    },
+    {
+      "nombre": "Javier",
+      "apellidos": "Rubin Chulia",
+      "email": "javierrubinchulia@example.com",
+      "direccion": "Av. el puerto, 78",
+      "telefono": "+34 688 15 48 98",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Alejandro",
+      "apellidos": "Garcia Martinez",
+      "email": "alejandrogarciamartinez@example.com",
+      "direccion": "Calle Mayor, 24",
+      "telefono": "+34 600 00 00 03",
+      "poblacion": "Castellon"
+    },
+    {
+      "nombre": "David",
+      "apellidos": "Lopez Navarro",
+      "email": "davidlopeznavarro@example.com",
+      "direccion": "Avenida Valencia, 12",
+      "telefono": "+34 600 00 00 04",
+      "poblacion": "Vila-real"
+    },
+    {
+      "nombre": "Maria",
+      "apellidos": "Torres Garcia",
+      "email": "mariatorresgarcia@example.com",
+      "direccion": "Calle San Tomas, 45",
+      "telefono": "+34 600 00 00 05",
+      "poblacion": "Benicassim"
+    },
+    {
+      "nombre": "Pablo",
+      "apellidos": "Martinez Ferrer",
+      "email": "pablomartinezferrer@example.com",
+      "direccion": "Calle Colon, 67",
+      "telefono": "+34 600 00 00 06",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Lucia",
+      "apellidos": "Ruiz Sanchez",
+      "email": "luciaruizsanchez@example.com",
+      "direccion": "Calle Alicante, 18",
+      "telefono": "+34 600 00 00 07",
+      "poblacion": "Torrent"
+    },
+    {
+      "nombre": "Adrian",
+      "apellidos": "Gomez Pastor",
+      "email": "adriangomezpastor@example.com",
+      "direccion": "Avenida del Mar, 32",
+      "telefono": "+34 600 00 00 08",
+      "poblacion": "Castellon"
+    },
+    {
+      "nombre": "Daniel",
+      "apellidos": "Romero Gil",
+      "email": "danielromerogil@example.com",
+      "direccion": "Calle San Vicente, 56",
+      "telefono": "+34 600 00 00 09",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Sara",
+      "apellidos": "Moreno Vidal",
+      "email": "saramorenovidal@example.com",
+      "direccion": "Calle Barcelona, 14",
+      "telefono": "+34 600 00 00 10",
+      "poblacion": "Paterna"
+    },
+    {
+      "nombre": "Miguel",
+      "apellidos": "Perez Molina",
+      "email": "miguelperezmolina@example.com",
+      "direccion": "Avenida Mediterraneo, 89",
+      "telefono": "+34 600 00 00 11",
+      "poblacion": "Benicassim"
+    },
+    {
+      "nombre": "Alvaro",
+      "apellidos": "Serrano Costa",
+      "email": "alvaroserranocosta@example.com",
+      "direccion": "Calle Cervantes, 21",
+      "telefono": "+34 600 00 00 12",
+      "poblacion": "Burriana"
+    },
+    {
+      "nombre": "Laura",
+      "apellidos": "Hernandez Soler",
+      "email": "laurahernandezsoler@example.com",
+      "direccion": "Calle La Paz, 43",
+      "telefono": "+34 600 00 00 13",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Sergio",
+      "apellidos": "Martin Beltran",
+      "email": "sergiomartinbeltran@example.com",
+      "direccion": "Calle San Pedro, 9",
+      "telefono": "+34 600 00 00 14",
+      "poblacion": "Almazora"
+    },
+    {
+      "nombre": "Marcos",
+      "apellidos": "Gimenez Marco",
+      "email": "marcosgimenezmarco@example.com",
+      "direccion": "Avenida Castellon, 73",
+      "telefono": "+34 600 00 00 15",
+      "poblacion": "Onda"
+    },
+    {
+      "nombre": "Paula",
+      "apellidos": "Blasco Ortega",
+      "email": "paulablascoortega@example.com",
+      "direccion": "Calle Doctor Fleming, 16",
+      "telefono": "+34 600 00 00 16",
+      "poblacion": "Sagunto"
+    },
+    {
+      "nombre": "Hugo",
+      "apellidos": "Mendez Calvo",
+      "email": "hugomendezcalvo@example.com",
+      "direccion": "Calle San Juan, 38",
+      "telefono": "+34 600 00 00 17",
+      "poblacion": "Manises"
+    },
+    {
+      "nombre": "Jorge",
+      "apellidos": "Ibañez Ramos",
+      "email": "jorgeibanezramos@example.com",
+      "direccion": "Avenida Hermanos Bou, 62",
+      "telefono": "+34 600 00 00 18",
+      "poblacion": "Castellon"
+    },
+    {
+      "nombre": "Andrea",
+      "apellidos": "Cortes Medina",
+      "email": "andreacortesmedina@example.com",
+      "direccion": "Calle Nueva, 27",
+      "telefono": "+34 600 00 00 19",
+      "poblacion": "Nules"
+    },
+    {
+      "nombre": "Ivan",
+      "apellidos": "Herrero Campos",
+      "email": "ivanherrerocampos@example.com",
+      "direccion": "Avenida Blasco Ibañez, 95",
+      "telefono": "+34 600 00 00 20",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Oscar",
+      "apellidos": "Marin Pardo",
+      "email": "oscarmarinpardo@example.com",
+      "direccion": "Calle Santa Ana, 11",
+      "telefono": "+34 600 00 00 21",
+      "poblacion": "Vila-real"
+    },
+    {
+      "nombre": "Claudia",
+      "apellidos": "Roca Miralles",
+      "email": "claudiarocamiralles@example.com",
+      "direccion": "Calle San Miguel, 48",
+      "telefono": "+34 600 00 00 22",
+      "poblacion": "Alcora"
+    },
+    {
+      "nombre": "Victor",
+      "apellidos": "Vazquez Rios",
+      "email": "victorvazquezrios@example.com",
+      "direccion": "Avenida Ausias March, 54",
+      "telefono": "+34 600 00 00 23",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Mario",
+      "apellidos": "Dominguez Cano",
+      "email": "mariodominguezcano@example.com",
+      "direccion": "Calle Madrid, 33",
+      "telefono": "+34 600 00 00 24",
+      "poblacion": "Mislata"
+    },
+    {
+      "nombre": "Elena",
+      "apellidos": "Ferrer Aparici",
+      "email": "elenaferreraparici@example.com",
+      "direccion": "Calle San Antonio, 19",
+      "telefono": "+34 600 00 00 25",
+      "poblacion": "Oropesa"
+    },
+    {
+      "nombre": "Raul",
+      "apellidos": "Aguilar Sanz",
+      "email": "raulaguilarsanz@example.com",
+      "direccion": "Avenida de Francia, 82",
+      "telefono": "+34 600 00 00 26",
+      "poblacion": "Valencia"
+    },
+    {
+      "nombre": "Fernando",
+      "apellidos": "Prieto Luna",
+      "email": "fernandoprietoluna@example.com",
+      "direccion": "Calle Mayor, 41",
+      "telefono": "+34 600 00 00 27",
+      "poblacion": "Lliria"
+    },
+    {
+      "nombre": "Cristina",
+      "apellidos": "Mora Castillo",
+      "email": "cristinamoracastillo@example.com",
+      "direccion": "Calle Valencia, 29",
+      "telefono": "+34 600 00 00 28",
+      "poblacion": "Betera"
+    },
+    {
+      "nombre": "Antonio",
+      "apellidos": "Fuentes Reyes",
+      "email": "antoniofuentesreyes@example.com",
+      "direccion": "Avenida del Puerto, 103",
+      "telefono": "+34 600 00 00 29",
+      "poblacion": "Burriana"
+    },
+    {
+      "nombre": "Manuel",
+      "apellidos": "Santos Lozano",
+      "email": "manuelsantoslozano@example.com",
+      "direccion": "Calle Castellon, 17",
+      "telefono": "+34 600 00 00 30",
+      "poblacion": "Burjassot"
+    }
+  ]
+}

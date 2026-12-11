@@ -1,0 +1,123 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculadora de alcoholemia</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contenedor {
+            background-color: white;
+            padding: 40px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3c72;
+            margin-bottom: 25px;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #3978e8;
+            box-shadow: 0 0 6px rgba(57,120,232,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #3978e8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #245bb5;
+            transform: scale(1.03);
+        }
+
+        output {
+            display: block;
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #f0f4fa;
+            border-radius: 8px;
+            color: #1e3c72;
+            font-size: 17px;
+            font-weight: bold;
+            line-height: 1.5;
+            min-height: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>Control de alcoholemia</h1>
+
+        <p>Introduce el nivel de alcohol en aire espirado (mg/l)</p>
+
+        <input type="text" id="alcoholemia">
+
+        <button>Calcula su alcoholemia</button>
+
+        <output></output>
+    </div>
+
+    <script>
+        let alcoholemia = document.querySelector("#alcoholemia")
+        let boton = document.querySelector("button")
+        let salida = document.querySelector("output")
+
+        boton.onclick = function(){
+            let level = alcoholemia.value*1
+            if (level >= 0.25 && level < 0.50){
+                salida.textContent = "500 pavillos y 4 puntos nene"
+            }else if(level > 0.50 && level <0.59){
+                salida.textContent = "1000 eurillos y 6 puntos chavalin"
+            }else if (level > 0.60){
+                salida.textContent = "Al truyo por borrachin"
+            }
+        }
+    </script>
+
+</body>
+</html>
